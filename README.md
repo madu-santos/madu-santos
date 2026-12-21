@@ -17,8 +17,10 @@ Estudante de Sistemas de Informação na Universidade Federal da Paraíba (UFPB)
 
 ### Estatísticas
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=madu-santos&show_icons=true&theme=tokyonight&hide_border=true&locale=pt-br" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=madu-santos&layout=compact&theme=tokyonight&hide_border=true&locale=pt-br" />
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=madu-santos&show_icons=true&locale=pt-br&bg_color=1a0b2e&title_color=c77dff&icon_color=c77dff&text_color=e9d5ff&ring_color=c77dff&border_color=7a3a99" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=madu-santos&layout=compact&locale=pt-br&bg_color=1a0b2e&title_color=c77dff&text_color=e9d5ff&border_color=7a3a99" />
+
+<img src="https://streak-stats.demolab.com?user=madu-santos&locale=pt_BR&background=1a0b2e&border=7a3a99&stroke=7a3a99&ring=c77dff&fire=c77dff&currStreakNum=c77dff&sideNums=c77dff&currStreakLabel=e9d5ff&sideLabels=e9d5ff&dates=a78bba" />
 
 ### Contato
 
